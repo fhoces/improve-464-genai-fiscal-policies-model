@@ -1,0 +1,75 @@
+Frozen note, study 464: Brollo, Dabla-Norris, de Mooij, Garcia-Macia, Hanappi, Liu, Nguyen, "Broadening the Gains from Generative AI: The Role of Fiscal Policies", IMF Staff Discussion Note SDN/2024/002, June 2024.
+Written before any run of our code. Clock (date, as printed): Mon Dec 28 17:15:20 PST 2026
+
+Paper copy used: the IMF PDF, sha256 cbdc57428f2b0ad9ae6e4170845ceb0f615f9ec449ea6f118fbb7af4a926400f (https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024002.pdf).
+
+1. MAIN NUMBER
+The change in the wage between the initial and the new steady state of the baseline automation scenario, no policy change: "an increase in wages of about 15 percent" (printed p. 9; Figure 4, panel 1, printed p. 10, where the bar reads about 15.5 by eye).
+Match rule, in full: within 4 percent in levels and the same direction; AND, because the number has two digits, it must round to the printed digits (15). Both conditions hold together. So a match is a wage rise in [14.5, 15.5).
+
+2. GATE (launch message: stop if the equations or parameters that make the 15 percent are not stated)
+The 15 percent is a comparison of two steady states. In a steady state the blocks the note gives only by citation (households' saving problem, price setting with nominal rigidities, Taylor rule) do not move the wage: they fix the steady-state markup and the return on capital, which are constants in both steady states. The blocks that make the steady-state wage are written out in Annex 1 (printed pp. 28 and 29): the nested CES sector production, the Cobb-Douglas final good, the worker values E and U, the benefit rule ub = rrat*w(-1) + ro*wbar, the value of a filled job J, free entry J = kappa/fv, and "Nash bargained wage" with bargaining power psi. Every parameter is printed in Annex Table 1.1 (printed p. 30), with the shock size (productivity of automated capital up 300 percent, printed p. 30) and the calibration targets (printed p. 29: unemployment 7 percent, job finding 45 percent, vacancy filling 70 percent; replacement ratio 50 percent; consumption loss on unemployment 20 to 30 percent; labor income share 61 percent, traditional capital income share 35 percent, Annex Table 1.1).
+What is not written is standard and has one usual form each (choices below): the Nash sharing rule (derived from the printed E, U, J), the matching function (Cobb-Douglas with the printed efficiency and elasticity; its form is confirmed by the printed numbers, since 0.56 = sqrt(0.45*0.70) only with one matching function for the whole economy), the steady-state return on capital (1/beta - 1 + delta), and the initial level of productivity of automated capital (not needed: the steady-state change depends only on the initial cost shares, the elasticities and the size of the shock).
+Gate: PASSED, with the solution of the full transition left out (not needed for the main number). Route 2 ("the study's own model run on its printed parameters"): 6 on a match, 5 on a miss.
+
+3. WHAT IS COMPUTED (steady state only)
+Final good numeraire. Sector i in {1,2}, symmetric at the start. Sector 1 gets A_m multiplied by 4 (300 percent rise); sector 2 unchanged. Total factor productivity A unchanged.
+(a) Factor price frontier. Rental rate of both capitals R = 1/beta - 1 + delta, the same in both steady states. Constant markup (epsilon_p = 6) in both steady states. The price of labor services x is the same in both sectors in a steady state (see c). With initial cost shares within a sector theta_n (labor), theta_k (traditional capital), theta_m (automated capital), the new unit cost of the LAC bundle relative to the old: chat_v^(1-eta_im) = (theta_n*xhat^(1-eta_im) + theta_m*(1/Ahat)^(1-eta_im)) / (theta_n + theta_m); the sector unit cost: chat^(1-eta_i) = theta_k*1 + (theta_n+theta_m)*chat_v^(1-eta_i). Cobb-Douglas final good: chat_1^vs * chat_2^(1-vs) = 1. Solve for xhat. eta_im = 2.5, eta_i = 0.5, vs = 0.5 (Annex Table 1.1).
+(b) Initial cost shares: theta_n = 0.61, theta_k = 0.35, theta_m = 0.04 (the two printed income-share targets of Annex Table 1.1, the remainder to automated capital). Read as shares of the sector's factor cost.
+(c) Labor market (one aggregate matching function M = mbar * S^mu * V^(1-mu), S = searchers at the start of the period = u(-1) + rho*n(-1); f = M/S; q = M/V; matches split between sectors in proportion to vacancies, so q and the value of a job are the same in both sectors and the steady state has one wage). Employment n = f/(rho + f*(1-rho)); unemployment u = 1 - n (end of period).
+  E - U = ((1-tau)*w - ub) / (1 - beta*(1-rho)*(1-f))   (from the printed E and U, same wage in both sectors)
+  J = (x - w) / (1 - beta*(1-rho)) = kappa / q            (printed J with tc = 0 and ALMP = 0 in a steady state; free entry)
+  Nash: psi*(1-tau)*J = (1-psi)*(E - U)                    (maximise (E-U)^psi * J^(1-psi) over w; ub taken as given)
+  ub = rrat*w + ro*wbar, rrat = 0.5, ro = 0.26, wbar = the initial steady-state wage, fixed.
+  Budget neutrality: tau*w*n = rrat*w*u (labor tax pays the unemployment insurance; ro*wbar is not a public outlay).
+  Parameters: rho = 0.06, mbar = 0.56, mu = 0.5, kappa = 0.04, psi = 0.65, beta = 0.989, delta = 0.025.
+(d) Initial steady state: f0 = 0.45 (printed target) gives theta0 = (f0/mbar)^2 and q0; the Nash and J equations then give w0 and x0 (the level of x is not printed; it is set by these targets, as the authors calibrated to them). New steady state: x1 = xhat*x0; solve for f1 (hence n1, u1, tau1, w1) from the three equations with wbar = w0.
+(e) Main number: 100*(w1/w0 - 1).
+
+4. OTHER CHECKS (names and targets fixed now)
+C1 (printed): employment in the affected sector, -20 percent (printed p. 9 and p. 30, a calibration target of the shock size; stated as the result of the 300 percent rise). Sector-1 employment n_1 = theta_n1 * vs * y / (mu_p * x); ratio new/old = (theta_n1'/theta_n1) * yhat / xhat, with yhat = nhat * xhat * (sum of vs_i*theta_ni before) / (sum after). Rule: within 4 percent and rounds to 20.
+C2 (printed, smaller scenario, printed p. 31): shock "about half the magnitude" read as Ahat = 2.5 (half of the 300 percent rise). Output +17 percent; labor income share in the affected sector -10 percentage points; total labor income share -5 percentage points. Same rule (round to the printed digits). Ahat = 2 (half in multiples) is a stated alternative, run as a diagnostic only.
+C3 (figure, read by eye, weaker): Figure 4 panel 1: consumption by an unemployed worker about +10.1 percent (= change of ub; the unemployed do not save in the model, footnote 11); unemployment rate about -1.6 percentage points; wage bar about 15.5. Annex Figure 1.1: baseline output about +43.7 percent, affected-sector labor share about -22 percentage points (by eye from the rendered page).
+C4 (calibration, printed): initial steady state gives unemployment about 7 percent; mbar implied by f0 and q0 = 0.70 is 0.56; kappa about 15 percent of the wage; consumption loss on unemployment 20 to 30 percent ((1-tau0)*w0 against ub0).
+Labor income share in a sector = theta_n (share of labor in factor cost, the 61 percent definition); total = vs-weighted average.
+
+5. CHOICES THE PAPER LEAVES OPEN (option chosen, why)
+- Steady-state comparison only; the transition path is not computed (the main number is a steady-state change, Figure 4 note).
+- Ahat = 4 in the new steady state (300 percent rise, permanent).
+- Initial cost shares 0.61 / 0.35 / 0.04 as above (printed targets; no profits inside the factor shares, since 61 + 35 already leaves no room for a 1/6 markup share).
+- R = 1/beta - 1 + delta for both capitals; capital goods cost one unit of the final good; delta the same for automated capital.
+- One matching function for the whole economy; vacancies split by sector; one common steady-state wage.
+- Nash sharing rule as written in 3(c), ub taken as given in the bargain (no effect of today's wage on tomorrow's benefit).
+- wbar = initial steady-state wage, fixed; tax pays only rrat*w*u.
+- tc = 0 and ALMP = 0 in both steady states (no policy change; the hiring cost runs only in periods with eps_tc = 1).
+- Diagnostics declared now (not alternatives for a match, reported apart): theta_m = 0.01 and 0.08; Nash with ub responding to today's wage; tax also paying ro*wbar.
+
+6. TESTS THAT MUST FAIL WHEN AN ERROR IS PLANTED
+- Ahat = 1 must give xhat = 1, w1 = w0, equal sector employment (unit test).
+- The initial steady state must reproduce u about 7 percent, q0 about 0.70, kappa/w0 within 0.10 to 0.20, loss in 0.20 to 0.30.
+- Planted errors (each must make the main check or C1 fail): labor and traditional capital shares swapped; R without delta; the elasticities eta_im and eta_i swapped; wbar indexed to the new wage.
+
+7. WHAT I HAD ALREADY SEEN
+The paper's text and figures (Figure 4, Annex Figures 1.1 and 1.2, Annex Table 1.1) and the triage's figure readings (15.5, 10.1, -1.6, 43.7). Before writing this note I did rough mental arithmetic of the frontier in step (a) with xhat near 1.15, which put the product of sector costs near 0.99, suggesting xhat a little above 1.15 (roughly 1.16 to 1.17). I also checked by hand that the printed labor-market numbers fit the calibration targets (mbar 0.561, w0 about 0.247, kappa/w0 about 0.16, loss about 21 percent). No code has been run.
+
+8. INPUTS
+No downloaded data. All inputs are values printed in the note (Annex Table 1.1, Annex 1 text, p. 9 and p. 31), typed into one settings file with their place in the paper ("inputs as printed").
+
+Added Mon Dec 28 17:17:50 PST 2026 (after the first run, which stopped with an error before any result was printed; I then printed a diagnostic grid of the
+Nash condition against f for the baseline, which showed wage changes between 14.5 and 16.5 percent over f from 0.45 to 1):
+The Nash condition in f changes sign twice on (0, 1): once at very low f (J near zero) and once near the calibrated f0. The first run
+bracketed [0.0001, 0.999] and found no sign change. The steady state used is the crossing from below to above nearest to f0 = 0.45
+(the one reached from the initial steady state; at Ahat = 1 it is f0 itself, a unit test). No equation, parameter or choice changed.
+
+Added Mon Dec 28 17:18:22 PST 2026 (after the run): the planted error "wbar indexed to the new wage" moves the wage by only 0.2 points; it is caught
+by the unemployed's consumption (check C3a), which moves from +10.6 to +16.4 percent. The test now also watches C3a. Noted here because
+section 6 said each planted error must make the main check or C1 fail.
+
+Added by the second check, Mon Dec 28 17:25:42 PST 2026: the diagnostics with a numeric automated-capital share kept labor at 0.61 and rescaled the three shares
+(so '0.08' was 0.077); they now keep traditional capital at 0.35 and give labor the rest. Two diagnostics added (0.03 and 0.05, the rounding
+range of the printed 61 and 35). The main number and every check are unchanged. The test 'R without delta' of section 6 was never run: the level of R
+does not enter the steady-state change, as section 2 says, so that error cannot be planted in this code.
+
+Added Mon Dec 28 17:28:45 PST 2026, after the second check and at the Improvement lead's request (improvement answer 181): a second form, chosen after the miss, sets
+the automated-capital share by solving for the printed -20 percent fall of affected-sector employment (input sector1_employment_target_pct).
+The frozen form (0.04) and its miss stay the result of record and the first block of out/checks.txt.

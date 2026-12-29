@@ -1,0 +1,75 @@
+{
+  "_source": "Values as printed in IMF Staff Discussion Note SDN/2024/002 (June 2024), Annex 1 and Annex Table 1.1",
+  "eta_im": {
+    "value": 2.5,
+    "where": "Annex Table 1.1, printed p. 30: elasticity of substitution in the labor-automated capital bundle"
+  },
+  "eta_i": {
+    "value": 0.5,
+    "where": "Annex Table 1.1, printed p. 30: elasticity between traditional capital and the bundle"
+  },
+  "varsigma": {
+    "value": 0.5,
+    "where": "Annex Table 1.1, printed p. 30: share of sectoral input in final goods production"
+  },
+  "labor_share": {
+    "value": 0.61,
+    "where": "Annex Table 1.1, printed p. 30: source of s_i, labor income share of 61 percent"
+  },
+  "trad_capital_share": {
+    "value": 0.35,
+    "where": "Annex Table 1.1, printed p. 30: source of alpha_i, traditional capital income share of 35 percent"
+  },
+  "rho": {
+    "value": 0.06,
+    "where": "Annex Table 1.1, printed p. 30: separation rate"
+  },
+  "mbar": {
+    "value": 0.56,
+    "where": "Annex Table 1.1, printed p. 30: matching efficiency"
+  },
+  "mu": {
+    "value": 0.5,
+    "where": "Annex Table 1.1, printed p. 30: matching elasticity"
+  },
+  "kappa": {
+    "value": 0.04,
+    "where": "Annex Table 1.1, printed p. 30: vacancy cost"
+  },
+  "psi": {
+    "value": 0.65,
+    "where": "Annex Table 1.1, printed p. 30: worker's wage bargaining power"
+  },
+  "rrat": {
+    "value": 0.5,
+    "where": "Annex Table 1.1, printed p. 30: replacement rate initial value; Annex 1 text printed p. 29"
+  },
+  "ro": {
+    "value": 0.26,
+    "where": "Annex Table 1.1, printed p. 30: other benefit of unemployed worker"
+  },
+  "beta": {
+    "value": 0.989,
+    "where": "Annex Table 1.1, printed p. 30: discount factor"
+  },
+  "delta": {
+    "value": 0.025,
+    "where": "Annex Table 1.1, printed p. 30: depreciation rate"
+  },
+  "f0": {
+    "value": 0.45,
+    "where": "Annex 1 text, printed p. 29: job-finding probability of 45 percent per quarter (calibration target)"
+  },
+  "shock_pct": {
+    "value": 300,
+    "where": "Annex 1 text, printed p. 30: productivity of automated capital up 300 percent by 2030"
+  },
+  "smaller_shock_fraction": {
+    "value": 0.5,
+    "where": "Annex 1 text, printed p. 31: about half the magnitude of the baseline"
+  },
+  "sector1_employment_target_pct": {
+    "value": -20,
+    "where": "Annex 1 text, printed p. 30 (also p. 9): the 300 percent shock results in a 20 percent fall of labor in the affected sector; used only by the setting theta_m_rule = calibrated"
+  }
+}

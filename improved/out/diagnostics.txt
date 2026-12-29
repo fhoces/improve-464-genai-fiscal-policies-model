@@ -1,0 +1,9 @@
+DIAGNOSTICS (declared before the run; not used for the match)
+frozen choices	wage +16.19%	sector-1 employment -21.71%	unemployment -2.01 pp	smaller: output +18.11%, sector-1 labor share -10.97 pp, total -5.36 pp
+theta_m = 0.01	wage +3.68%	sector-1 employment -5.43%	unemployment -0.56 pp	smaller: output +4.16%, sector-1 labor share -3.03 pp, total -1.44 pp
+theta_m = 0.08	wage +37.35%	sector-1 employment -41.07%	unemployment -3.59 pp	smaller: output +41.35%, sector-1 labor share -19.18 pp, total -9.80 pp
+theta_m = 0.03 (second check: rounding of the printed 61 and 35)	wage +11.75%	sector-1 employment -16.36%	unemployment -1.56 pp	smaller: output +13.19%, sector-1 labor share -8.51 pp, total -4.11 pp
+theta_m = 0.05 (second check: rounding of the printed 61 and 35)	wage +20.93%	sector-1 employment -26.90%	unemployment -2.44 pp	smaller: output +23.34%, sector-1 labor share -13.27 pp, total -6.54 pp
+Nash with ub moving with today's wage	wage +16.15%	sector-1 employment -21.77%	unemployment -1.94 pp	smaller: output +18.06%, sector-1 labor share -10.97 pp, total -5.36 pp
+tax also pays ro*wbar	wage +16.15%	sector-1 employment -21.50%	unemployment -2.28 pp	smaller: output +18.32%, sector-1 labor share -10.97 pp, total -5.36 pp
+smaller scenario read as Ahat = 2	wage +16.19%	sector-1 employment -21.71%	unemployment -2.01 pp	smaller: output +11.02%, sector-1 labor share -7.05 pp, total -3.44 pp

@@ -1,0 +1,9 @@
+unit: Ahat = 1 gives no change	PASSED	xhat 1.000000000000, wage -1.39e-12, sector-1 employment 7.99e-13
+unit: new steady state at Ahat = 1 has f = f0	PASSED	f 0.4500000000
+unit: shares at no change are the inputs	PASSED	(0.61, 0.35, 0.040000000000000036)
+unit: shares after the change add to 1	PASSED	1.000000000000000
+planted: labor and traditional capital shares swapped	PASSED	wage +28.91% (frozen +16.19), sector-1 employment -37.57% (frozen -21.71), unemployed consumption +19.02% (frozen +10.65): caught=True
+planted: elasticities eta_im and eta_i swapped	PASSED	wage +3.34% (frozen +16.19), sector-1 employment +3.72% (frozen -21.71), unemployed consumption +2.20% (frozen +10.65): caught=True
+planted: wbar indexed to the new wage	PASSED	wage +16.37% (frozen +16.19), sector-1 employment -22.51% (frozen -21.71), unemployed consumption +16.37% (frozen +10.65): caught=True
+planted: 300 percent read as a multiple of 3	PASSED	wage +9.49% (frozen +16.19), sector-1 employment -13.06% (frozen -21.71), unemployed consumption +6.24% (frozen +10.65): caught=True
+planted: final-good share of the shocked sector 0.25 instead of 0.5	PASSED	wage +6.99% (frozen +16.19), sector-1 employment -28.19% (frozen -21.71), unemployed consumption +4.60% (frozen +10.65): caught=True

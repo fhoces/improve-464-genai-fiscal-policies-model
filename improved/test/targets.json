@@ -1,0 +1,18 @@
+{
+ "_note": "Numbers printed in the note or read off its figures. Used only by test/check.py, never by code/.",
+ "main": {"key": "baseline.wage_pct", "target": 15, "digits": 0, "kind": "printed", "where": "p. 9 text: an increase in wages of about 15 percent"},
+ "C1": {"key": "baseline.sector1_employment_pct", "target": -20, "digits": 0, "kind": "printed", "where": "p. 9 and p. 30: a 20 percent decline in employment in the affected sector"},
+ "C2a": {"key": "smaller.output_pct", "target": 17, "digits": 0, "kind": "printed", "where": "p. 31: output increases by about 17 percent"},
+ "C2b": {"key": "smaller.sector1_labor_share_pp", "target": -10, "digits": 0, "kind": "printed", "where": "p. 31: the affected sector's labor income share, down 10 percentage points"},
+ "C2c": {"key": "smaller.total_labor_share_pp", "target": -5, "digits": 0, "kind": "printed", "where": "p. 31: total labor income share falls by 5 percentage points"},
+ "C3a": {"key": "baseline.cons_unemployed_pct", "target": 10.1, "digits": null, "kind": "figure", "where": "Figure 4 panel 1, by eye"},
+ "C3b": {"key": "baseline.unemployment_pp", "target": -1.6, "digits": null, "kind": "figure", "where": "Figure 4 panel 1, by eye"},
+ "C3c": {"key": "baseline.wage_pct", "target": 15.5, "digits": null, "kind": "figure", "where": "Figure 4 panel 1, by eye"},
+ "C3d": {"key": "baseline.output_pct", "target": 43.7, "digits": null, "kind": "figure", "where": "Annex Figure 1.1 panel 2, by eye"},
+ "C3e": {"key": "baseline.sector1_labor_share_pp", "target": -22, "digits": null, "kind": "figure", "where": "Annex Figure 1.1 panel 1, by eye"},
+ "C4a": {"key": "baseline.initial.u", "target": 0.07, "digits": 2, "kind": "printed", "where": "p. 29: unemployment rate of 7 percent (target)"},
+ "C4b": {"key": "baseline.initial.mbar_implied", "target": 0.56, "digits": 2, "kind": "printed", "where": "Annex Table 1.1: matching efficiency 0.56, from targets f 0.45 and q 0.70"},
+ "C4c": {"key": "baseline.initial.q", "target": 0.70, "digits": 2, "kind": "printed", "where": "p. 29: vacancy-filling probability 70 percent (target)"},
+ "C4d": {"key": "baseline.initial.kappa_over_w", "range": [0.10, 0.20], "kind": "printed", "where": "Annex Table 1.1: vacancy cost about 15 percent of average wage"},
+ "C4e": {"key": "baseline.initial.cons_loss", "range": [0.20, 0.30], "kind": "printed", "where": "p. 29: 20 to 30 percent consumption loss upon unemployment"}
+}
