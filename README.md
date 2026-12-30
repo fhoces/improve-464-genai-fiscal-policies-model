@@ -25,3 +25,5 @@ Python 3, standard library only. From `improved/`:
 It runs two forms and prints both: the form fixed before the run (automated-capital share 4 percent, a miss) and a form chosen after the miss
 (the share set by the note's printed 20 percent fall of affected-sector employment, a match). It writes `out/results.json`, `out/checks.txt` (each number against the note), `out/tests.txt` (unit tests and
 planted errors) and `out/diagnostics.txt` (other readings of the choices the note leaves open). The run takes a few seconds.
+
+**30 December 2026.** The mark "form chosen after the miss" was dropped: under the census project's match rule since 29 December 2026 (within 10 percent of the printed number, same direction) the form fixed before the run matches on its own, and the level, 5 of 6, rests on it. The form found afterwards stays on record as a diagnostic. See the note of 30 December 2026 in the report.

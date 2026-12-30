@@ -6,7 +6,7 @@
 | Authors | Brollo, Dabla-Norris, de Mooij, Garcia-Macia, Hanappi, Liu and Nguyen, 2024 (IMF Staff Discussion Note SDN/2024/002) |
 | Version used | IMF Staff Discussion Note SDN/2024/002, June 2024, https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024002.pdf |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 5 of 6: the note's model, run on its printed parameters, gives a wage rise of 16.2 percent against the printed "about 15 percent" in the form fixed before the run (a miss), and 14.7 percent in a form chosen after the miss that uses a target the note states (a match); marks "steady state only; our code; form chosen after the miss" |
+| Census score after | 5 of 6: the note's model, run on its printed parameters, gives a wage rise of 16.2 percent against the printed "about 15 percent" in the form fixed before the run, within 10 percent (notes of 29 and 30 December 2026 below); a form chosen afterwards gives 14.7 percent; marks "steady state only; our code" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.88 dollars at API list prices: 2.52 for the searches, the code and its checks and 3.36 for the second check and this repository |
@@ -50,3 +50,7 @@ Everything is in `improved/`. `code/` (the model, the settings file of open choi
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
+
+## Note of 30 December 2026: the mark "form chosen after the miss" dropped
+
+On 30 December 2026 the project lead dropped the mark "form chosen after the miss" for this study. Under the census project's match rule in force since 29 December 2026 (within 10 percent of the printed number, same direction; rules stated earlier in this file are those of their date) the form fixed before the run matches on its own: a wage rise of 16.2 percent against the printed "about 15 percent", 8 percent above. The level rests on that form. The form that sets the unprinted share by the note's own printed fall of employment (14.7 percent), chosen after the earlier miss, stays on record as a diagnostic. The level, 5 of 6, does not change.
