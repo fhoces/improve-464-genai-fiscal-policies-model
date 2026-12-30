@@ -46,3 +46,7 @@ Python 3 (run with 3.11), standard library only. From the folder `improved/`: `p
 
 ## 9. Files
 Everything is in `improved/`. `code/` (the model, the settings file of open choices, the one command), `inputs/` (the parameters printed in the note, with their pages, and their source), `test/` (the printed numbers used as targets, the checks, the unit tests and planted errors, the declared diagnostics), `out/` (results, checks, tests, diagnostics and the list of choices), `log/frozen.txt` (the note fixed before the run, with dated additions).
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
